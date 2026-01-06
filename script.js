@@ -20,15 +20,15 @@ formElement.addEventListener("submit", function( event ){
     if(etàImputElement.value < 18){
         let prezzoBiglietto = prezzoBigliettoStandard - scontoMin;
         console.log(`prezzo del biglietto ${prezzoBiglietto.toFixed(2)}`);
-        costoElement.textContent = prezzoBiglietto + " " + "€";
+        costoElement.textContent = prezzoBiglietto.toFixed(2) + " " + "€";
     } else if(etàImputElement.value > 65){
         let prezzoBiglietto = prezzoBigliettoStandard - scontoOv;
         console.log(`prezzo del biglietto ${prezzoBiglietto.toFixed(2)}`);
-        costoElement.textContent = prezzoBiglietto + " " + "€";
+        costoElement.textContent = prezzoBiglietto.toFixed(2) + " " + "€";
     } else {
         let prezzoBiglietto = prezzoBigliettoStandard;
         console.log(`prezzo del biglietto ${prezzoBiglietto.toFixed(2)}`);
-        costoElement.textContent = prezzoBiglietto + " " + "€";
+        costoElement.textContent = prezzoBiglietto.toFixed(2) + " " + "€";
     }
 })
 
