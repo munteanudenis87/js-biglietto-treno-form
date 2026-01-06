@@ -1,3 +1,7 @@
+body{
+    background-image: url(https://www.vmcdn.ca/f/files/rmotoday/2022/20221027/cp-holiday-train-2-2021-nz-0754.jpg);
+    height: 75px;
+}
 .logo-img{
     height: 30px;
 }
@@ -20,7 +24,11 @@
     display: ruby;
 }
 .biglietto{
-    background-color: aqua;
+    background-color: white;
+    background-image: url(https://img.freepik.com/vettori-gratuito/locomotiva-a-vapore-in-stile-vintage_1308-106942.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: 65%;
+    background-repeat: no-repeat;
+    background-position: right bottom;
     padding: 1rem;
-    border: solid;
+    border: solid red;
 }
